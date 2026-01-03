@@ -1,0 +1,50 @@
+body {
+  font-family: Arial;
+  background: white;
+  color: black;
+}
+
+/* two-column layout */
+.container {
+  display: flex;
+  padding: 20px;
+  gap: 50px;
+}
+
+/* LEFT SIDE */
+.left {
+  width: 50%;
+}
+
+/* big square image */
+.big-photo {
+  width: 350px;
+  height: 350px;
+  background: #cfe2f3;
+  border: 2px solid black;
+  object-fit: cover;
+}
+
+/* paragraph text under image */
+.about-text {
+  width: 350px;
+  margin-top: 10px;
+}
+
+/* RIGHT SIDE */
+.right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* the blue boxes like your picture */
+.subpage-box {
+  width: 400px;
+  height: 120px;
+  border: 2px solid black;
+  background: #cfe2f3;
+  padding: 10px;
+  text-align: center;
+}
